@@ -8,6 +8,7 @@ Originally based off (forked) <https://github.com/nwtn/php-respimg>
 
 New Packagist releases of PhpImageOptimizer have ended. This repository remains open for PHP and dependency compatibility maintenance. Existing releases remain available on Packagist.
 
+- For a library that combines resizing and optional compression, try [Spatie Image](https://packagist.org/packages/spatie/image). Check its PHP requirements and update your image-processing calls when migrating.
 - For resizing, cropping, or WebP output, use [Intervention Image](https://image.intervention.io/). If your application already uses Imagick and only needs resizing, the [Imagick PHP extension](https://www.php.net/manual/en/book.imagick.php) can handle it directly.
 - For an optional compression pass after resizing and encoding, use [Spatie Image Optimizer](https://github.com/spatie/image-optimizer). It runs external optimizer binaries.
 - If you rely on `smartResize()`, compare representative output before switching. Check dimensions, transparency, metadata, and visual quality. Keep any existing responsive image filenames that your application references.

@@ -6,7 +6,7 @@
 	"minimum-stability": "dev",
 	"prefer-stable": true,
 	"type": "library",
-	"abandoned": true,
+	"abandoned": "spatie/image",
 	"authors": [
 		{
 			"name": "James John McGuire",
